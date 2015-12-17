@@ -1,0 +1,1 @@
+O programa faz uso da linguagem Prolog. 
