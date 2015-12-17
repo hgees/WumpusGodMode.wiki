@@ -1,0 +1,3 @@
+O cenário do programa é composto por 16 'casas', diferenciadas por suas coordenadas. Tais casas podem ser compostas por buracos, o próprio Wumpus, o ouro, ou até mesmo pode estar vazia, isto é segura. 
+
+O objetivo do agente002 no jogo é pegar o ouro, matar o Wumpus e retornar a sua 'casa' de origem ([1,1]). Para isso, o agente deve ter cuidado para não cair em um buraco ou ficar na mesma casa do Wumpus enquanto ele estiver vivo. A movimentação é feita de casa m casa, podendo mover-se somente para as casas adjacentes. 
